@@ -1,0 +1,125 @@
+{
+  "churn": [
+    {
+      "model": "XGBoost (tuned)",
+      "accuracy": 0.6636,
+      "precision": 0.6031,
+      "recall": 0.9279,
+      "f1": 0.7311,
+      "roc_auc": 0.7709,
+      "pr_auc": 0.7264,
+      "brier": 0.2207
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.6692,
+      "precision": 0.6088,
+      "recall": 0.9194,
+      "f1": 0.7325,
+      "roc_auc": 0.7689,
+      "pr_auc": 0.7245,
+      "brier": 0.2194
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6576,
+      "precision": 0.5984,
+      "recall": 0.9279,
+      "f1": 0.7275,
+      "roc_auc": 0.7613,
+      "pr_auc": 0.7114,
+      "brier": 0.2262
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.6623,
+      "precision": 0.6026,
+      "recall": 0.9231,
+      "f1": 0.7292,
+      "roc_auc": 0.7615,
+      "pr_auc": 0.7175,
+      "brier": 0.2234
+    }
+  ],
+  "purchase": [
+    {
+      "model": "XGBoost (tuned)",
+      "accuracy": 0.7974,
+      "precision": 0.7637,
+      "recall": 0.2173,
+      "f1": 0.3384,
+      "roc_auc": 0.7698,
+      "pr_auc": 0.5648,
+      "brier": 0.1505
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.8005,
+      "precision": 0.7618,
+      "recall": 0.2368,
+      "f1": 0.3613,
+      "roc_auc": 0.7677,
+      "pr_auc": 0.5651,
+      "brier": 0.1503
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.797,
+      "precision": 0.7857,
+      "recall": 0.2037,
+      "f1": 0.3235,
+      "roc_auc": 0.7547,
+      "pr_auc": 0.5435,
+      "brier": 0.1547
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7984,
+      "precision": 0.7724,
+      "recall": 0.2183,
+      "f1": 0.3404,
+      "roc_auc": 0.7576,
+      "pr_auc": 0.557,
+      "brier": 0.1507
+    }
+  ],
+  "clv": [
+    {
+      "model": "XGBoost (tuned)",
+      "mae": 468.3,
+      "rmse": 2427.22,
+      "r2": 0.5338
+    },
+    {
+      "model": "Ridge Regression",
+      "mae": 460.68,
+      "rmse": 2501.51,
+      "r2": 0.5048
+    },
+    {
+      "model": "Random Forest",
+      "mae": 460.36,
+      "rmse": 2488.54,
+      "r2": 0.51
+    },
+    {
+      "model": "Gradient Boosting",
+      "mae": 473.55,
+      "rmse": 2342.52,
+      "r2": 0.5658
+    }
+  ],
+  "best_models": {
+    "churn": "XGBoost (tuned)",
+    "purchase": "XGBoost (tuned)",
+    "clv": "XGBoost (tuned)"
+  },
+  "silhouette_by_k": {
+    "2": 0.4629,
+    "3": 0.3563,
+    "4": 0.3626,
+    "5": 0.3225,
+    "6": 0.3278,
+    "7": 0.2893
+  }
+}
